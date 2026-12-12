@@ -1,0 +1,583 @@
+[
+ {
+  "id": 110,
+  "name": "Murlocs - APM",
+  "tier": 1,
+  "tier_rank": 2,
+  "difficulty": 1,
+  "primary_tribe": 14,
+  "core_cards": [
+   134555,
+   96786,
+   87084,
+   135940,
+   98948
+  ],
+  "addon_cards": [
+   108922,
+   126641,
+   116178,
+   133026,
+   135473,
+   101314,
+   122281
+  ],
+  "representative_card": "BG37_022",
+  "how_to_play": "Use [[Brann Bronzebeard||96786]] + [[Gorloc Gardener||134555]] to generate infinite gold. In the beginning, you'll need some Brann's Blessing using [[Greymist Infiltrator||135473]] for a combat to achieve infinite gold. Then, scale using [[Primitive Painter||122281]] to stabilize. Your main scaling is [[Young Murk-Eye||87084]] + [[Ambitious Recruit||135940]] leaving only murlocs you want to keep in your hand ([[Flighty Scout||120677]] or [[Costume Enthusiast||126641]])",
+  "when_to_commit": "[[Brann Bronzebeard||96786]]  + [[Gorloc Gardener||134555]]",
+  "common_enablers": "[[Brann Bronzebeard||96786]]\r\n[[Gorloc Gardener||134555]]",
+  "summary": "Cast tavern 3 spells to scale Murlocs",
+  "previous_tier": null,
+  "last_updated": "2026-12-11T18:03:28.385900Z",
+  "tier_last_updated": "2026-12-03T06:59:06.101638Z",
+  "created_at": "2026-12-03T06:59:06.101854Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 89,
+  "name": "Pirates - APM Bounties",
+  "tier": 3,
+  "tier_rank": 3,
+  "difficulty": 1,
+  "primary_tribe": 23,
+  "core_cards": [
+   122516,
+   122921,
+   96786,
+   122520
+  ],
+  "addon_cards": [
+   98889,
+   134577,
+   103676
+  ],
+  "representative_card": "BG33_823",
+  "how_to_play": "Go infinite with [[Sky Admiral Rogers||122516]] + [[Proud Privateer||122520]] setup, [[Brann Bronzebeard||96786]] helps to get the ball rolling. Use [[Wizened Captain||122921]] to scale with the spells that you cast.",
+  "when_to_commit": "[[Sky Admiral Rogers||122516]] + [[Proud Privateer||122520]] infinite gold",
+  "common_enablers": "[[Sky Admiral Rogers||122516]]",
+  "summary": "Use infinite money to scale pirates",
+  "previous_tier": 2,
+  "last_updated": "2026-12-02T06:38:47.398770Z",
+  "tier_last_updated": "2026-12-02T06:38:47.398766Z",
+  "created_at": "2026-08-05T17:35:02.294566Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 73,
+  "name": "Dragons - APM Evoker",
+  "tier": 3,
+  "tier_rank": 3,
+  "difficulty": 1,
+  "primary_tribe": 24,
+  "core_cards": [
+   108463,
+   120301,
+   122516,
+   122520
+  ],
+  "addon_cards": [
+   96786,
+   95006
+  ],
+  "representative_card": "BG32_822",
+  "how_to_play": "[[Fire-forged Evoker||120301]] scales with the amount of spells you cast. Your spell generation comes from casting bounties with [[Sky Admiral Rogers||122516]] and [[Proud Privateer||122520]]. Must be infinite with this comp, may use [[Brann Bronzebeard||96786]] to help achieve that. Cycle every cheap card ([[Sellemental||64038]]) to spend gold and stay infinite. Leave [[Persistent Poet||108463]] on your board to capture permanent stats from Evoker. Get permanent divine shield on Evoker using [[Amber Guardian||95006]].",
+  "when_to_commit": "[[Fire-forged Evoker||120301]] + [[Sky Admiral Rogers||122516]] + [[Proud Privateer||122520]]",
+  "common_enablers": "[[Sky Admiral Rogers||122516]]",
+  "summary": "Cast spells to scale dragons",
+  "previous_tier": 2,
+  "last_updated": "2026-12-02T06:31:15.357556Z",
+  "tier_last_updated": "2026-12-02T06:31:15.357551Z",
+  "created_at": "2025-12-15T03:27:17.298400Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 3,
+  "name": "Undead - APM Undead",
+  "tier": 2,
+  "tier_rank": 1,
+  "difficulty": 1,
+  "primary_tribe": 11,
+  "core_cards": [
+   95265,
+   126733,
+   122520,
+   122516
+  ],
+  "addon_cards": [
+   96786,
+   134555
+  ],
+  "representative_card": "BG34_692",
+  "how_to_play": "[[Sky Admiral Rogers||122516]] combined with [[Proud Privateer||122520]] gives you lots of gold to hit more of your setup.  Additional cards that help you become infinite include [[Gorloc Gardener||134555]] and [[Brann Bronzebeard||96786]], but can be cut once you commit more undeads to your board. Cycle every single free card ([[Tavern Tempest||64077]]) so you stay infinite. After you're infinite, scale undead attack using bounties + [[Forsaken Weaver||126733]]. Run many reborn golden [[Handless Forsaken||95265]] to be strong.",
+  "when_to_commit": "Bounty Generation ([[Sky Admiral Rogers||122516]]) + [[Proud Privateer||122520]] + [[Forsaken Weaver||126733]]",
+  "common_enablers": "[[Sky Admiral Rogers||122516]]",
+  "summary": "Scale undead attack with infinite gold",
+  "previous_tier": 1,
+  "last_updated": "2026-12-10T08:03:14.890337Z",
+  "tier_last_updated": "2026-12-10T08:03:14.890334Z",
+  "created_at": "2024-11-25T15:10:44.463088Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 114,
+  "name": "Elementals - Deathrattle",
+  "tier": 2,
+  "tier_rank": 1,
+  "difficulty": 3,
+  "primary_tribe": 18,
+  "core_cards": [
+   97408,
+   134543,
+   134539,
+   64062,
+   62230
+  ],
+  "addon_cards": [
+   135872,
+   135876
+  ],
+  "representative_card": "BG37_014",
+  "how_to_play": "Generate elementals with the [[Gentle Djinni||64062]] + [[Titus Rivendare||97408]] combo. Could use [[Monstrous Macaw||62230]] to proc Djinni also. Then, use [[Land Upheaver||134539]] to add a lot of stats to your board. Reborn it using the reborn spell from [[Effusive Dancer||134543]] or cycling [[Thunder Knight||134537]]. Golden core elementals using [[Crafty Cookfire||135872]].",
+  "when_to_commit": "[[Land Upheaver||134539]] + [[Gentle Djinni||64062]] + [[Titus Rivendare||97408]]",
+  "common_enablers": "[[Gentle Djinni||64062]]",
+  "summary": "Scale elementals using deathrattles",
+  "previous_tier": 3,
+  "last_updated": "2026-12-11T17:53:36.951824Z",
+  "tier_last_updated": "2026-12-11T17:53:36.951819Z",
+  "created_at": "2026-12-10T08:29:52.294355Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 21,
+  "name": "Mechs - Divine Shield",
+  "tier": 3,
+  "tier_rank": 5,
+  "difficulty": 2,
+  "primary_tribe": 17,
+  "core_cards": [
+   135013,
+   130298,
+   135916,
+   61930,
+   135023
+  ],
+  "addon_cards": [
+   134549,
+   123644,
+   132895
+  ],
+  "representative_card": "BG28_741",
+  "how_to_play": "Use [[Light Generator||135023]] plus a bunch of shields to scale attack of your spells and buff your [[Sanctify||122899]]. Then, cast a bunch of Sanctify using targetted spells on [[Surging Sanctifier||135013]]. [[Balinda Stonehearth||130298]] doubles your scaling. The best mechs to scale are [[Deflect-o-Bot||61930]] and [[Defense Mechanism||135916]] with a [[Annoy-o-Module||96812]] attached.",
+  "when_to_commit": "[[Surging Sanctifier||135013]] + [[Light Generator||135023]]",
+  "common_enablers": "Divine shield midgame ([[Hammer Hero||134549]])",
+  "summary": "Play spells to buff Divine Shields",
+  "previous_tier": 2,
+  "last_updated": "2026-12-02T06:35:56.242659Z",
+  "tier_last_updated": "2026-02-13T19:43:59.595017Z",
+  "created_at": "2024-11-25T15:10:44.463088Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 108,
+  "name": "Dragons - Dragonstorm",
+  "tier": 3,
+  "tier_rank": 1,
+  "difficulty": 2,
+  "primary_tribe": 24,
+  "core_cards": [
+   116025,
+   134535,
+   101314,
+   120299,
+   134533
+  ],
+  "addon_cards": [
+   105852
+  ],
+  "representative_card": "BG37_011",
+  "how_to_play": "Use [[Felfire Conjurer||120299]] to scale spell power and [[Twilight Traverser||134535]] to generate dragons. [[Drakkari Enchanter||101314]] doubles both of these effect. Activate [[Efficient Engineer||116025]] on [[Twilight Traverser||134535]] to generate even more dragons. Finally, activate [[Scaled Sovereign||134533]] as many times as possible a turn using your generated dragons once you have your entire setup.",
+  "when_to_commit": "[[Drakkari Enchanter||101314]] + [[Twilight Traverser||134535]] + [[Efficient Engineer||116025]] for good econ and triples",
+  "common_enablers": "[[Twilight Traverser||134535]]",
+  "summary": "Cast Dragonstorm to buff dragons end of turn",
+  "previous_tier": null,
+  "last_updated": "2026-12-02T06:24:58.812319Z",
+  "tier_last_updated": "2026-12-02T06:24:58.812314Z",
+  "created_at": "2026-12-02T06:24:58.812635Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 111,
+  "name": "Eclectic Lightfang",
+  "tier": 3,
+  "tier_rank": 3,
+  "difficulty": 3,
+  "primary_tribe": 0,
+  "core_cards": [
+   101314,
+   116025,
+   136346
+  ],
+  "addon_cards": [
+   99035,
+   135916
+  ],
+  "representative_card": "BG37_318",
+  "how_to_play": "Use [[Eclectic Musician||136346]] + [[Drakkari Enchanter||101314]] to scale all your tribes end of turn. Roll for as many [[Efficient Engineer||116025]] as possible to proc on your [[Eclectic Musician||136346]].",
+  "when_to_commit": "[[Eclectic Musician||136346]] + [[Drakkari Enchanter||101314]] or [[Efficient Engineer||116025]]",
+  "common_enablers": "[[Eclectic Musician||136346]]",
+  "summary": "Scale all tribes end of turn",
+  "previous_tier": null,
+  "last_updated": "2026-12-03T07:10:38.829892Z",
+  "tier_last_updated": "2026-12-03T07:10:10.087645Z",
+  "created_at": "2026-12-03T07:10:10.087892Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 12,
+  "name": "Beasts - Goldrinn",
+  "tier": 3,
+  "tier_rank": 1,
+  "difficulty": 2,
+  "primary_tribe": 20,
+  "core_cards": [
+   59955,
+   97408,
+   62230,
+   98824,
+   130996
+  ],
+  "addon_cards": [
+   132800,
+   70790,
+   98831
+  ],
+  "representative_card": "BGS_018",
+  "how_to_play": "Proc [[Goldrinn, the Great Wolf||59955]] as many times as possible using [[Monstrous Macaw||62230]] and [[Titus Rivendare||97408]]. Then, summon beasts using [[Sewer Lord||130996]] which will benefit from Goldrinn's aura effect. [[Banana Slamma||98824]] multiplies the attack of your summon and deals with big minions. [[Headhunter Gryphon||132800]] generates beasts and is good for economy.",
+  "when_to_commit": "[[Goldrinn, the Great Wolf||59955]] + [[Monstrous Macaw||62230]] or [[Titus Rivendare||97408]]",
+  "common_enablers": "[[Headhunter Gryphon||132800]]\r\n[[Monstrous Macaw||62230]]",
+  "summary": "Scale summoned beasts in combat",
+  "previous_tier": 2,
+  "last_updated": "2026-12-09T08:43:54.055747Z",
+  "tier_last_updated": "2026-12-09T08:43:54.055743Z",
+  "created_at": "2024-11-25T15:10:44.463088Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 112,
+  "name": "Elementals - Keyword",
+  "tier": 3,
+  "tier_rank": 1,
+  "difficulty": 3,
+  "primary_tribe": 18,
+  "core_cards": [
+   135876,
+   136053
+  ],
+  "addon_cards": [
+   135215,
+   134587,
+   134543,
+   135872,
+   90425,
+   64189,
+   86783
+  ],
+  "representative_card": "BG37_888",
+  "how_to_play": "In the midgame, use [[Desert Duelist||135876]] to scale. Buy every taunt spell to add +6/6 to board, and use cards such as [[Temple Keeper||136053]] and [[Brutal Bristlethorn||134587]] to add keywords on some premium cards. Slowly add [[Mantid Queen||86783]] and [[Leeroy the Reckless||90425]] to your board so your scam can have good keywords.",
+  "when_to_commit": "[[Desert Duelist||135876]] + Keyword generation ([[Temple Keeper||136053]])",
+  "common_enablers": "[[Desert Duelist||135876]]",
+  "summary": "Add keywords to scale board",
+  "previous_tier": null,
+  "last_updated": "2026-12-09T09:04:05.815742Z",
+  "tier_last_updated": "2026-12-09T09:04:05.815740Z",
+  "created_at": "2026-12-09T09:04:05.815949Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 106,
+  "name": "Quilboar - Keywords",
+  "tier": 2,
+  "tier_rank": 1,
+  "difficulty": 3,
+  "primary_tribe": 43,
+  "core_cards": [
+   122566,
+   130149,
+   136053,
+   134579,
+   134587
+  ],
+  "addon_cards": [
+   98946,
+   130153,
+   80755,
+   116025,
+   101314
+  ],
+  "representative_card": "BG35_431",
+  "how_to_play": "Scale your gems with [[Prickly Piper||98946]], [[Sanguine Refiner||122566]], [[Sanguine Champion||80755]], or cycling [[Fearless Foodie||113154]]. [[Voidtouched Geopriestess||134579]] is an insane card and randomly buying a taunt spell gives your whole board 2 blood gems. Then, put keywords on your [[Earthsong Shaman||130149]]. Taunt is easy to find, Divine shield with [[Hog Watcher||122737]], and the rest with [[Temple Keeper||136053]]. [[Drakkari Enchanter||101314]] is your end of turn multiplier and use [[Efficient Engineer||116025]] to proc the end of turn of your shaman if you end up playing into end of turn.",
+  "when_to_commit": "Gem scaling ([[Sanguine Refiner||122566]]) + [[Voidtouched Geopriestess||134579]]",
+  "common_enablers": "Gem scaling ([[Sanguine Refiner||122566]])",
+  "summary": "Play gems end of turn",
+  "previous_tier": null,
+  "last_updated": "2026-12-11T17:51:53.518491Z",
+  "tier_last_updated": "2026-12-02T06:11:21.177871Z",
+  "created_at": "2026-12-02T06:11:21.178089Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 98,
+  "name": "Menagerie",
+  "tier": 2,
+  "tier_rank": 3,
+  "difficulty": 2,
+  "primary_tribe": 0,
+  "core_cards": [
+   96786,
+   130298,
+   133329
+  ],
+  "addon_cards": [
+   120299,
+   136110,
+   136125
+  ],
+  "representative_card": "BG36_640",
+  "how_to_play": "Play spells onto [[Gatekeeper Amalgam||133329]] to buff one minion of each type. [[Balinda Stonehearth||130298]] doubles your scaling, and [[Brann Bronzebeard||96786]] increases spell generation and overall economy. If Deity is Y'sharajj, then running reborn amalgam is very strong because Y'sharajj will resummon a big unit.",
+  "when_to_commit": "[[Gatekeeper Amalgam||133329]] + [[Balinda Stonehearth||130298]] or spell power ([[Felfire Conjurer||120299]])",
+  "common_enablers": "Spell power ([[Felfire Conjurer||120299]])\r\n[[Gatekeeper Amalgam||133329]]",
+  "summary": "Cast targetted spells to scale all tribes",
+  "previous_tier": 1,
+  "last_updated": "2026-12-03T11:37:45.115262Z",
+  "tier_last_updated": "2026-11-04T08:59:30.854486Z",
+  "created_at": "2026-09-29T16:57:39.647584Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 115,
+  "name": "Beasts - Moonbeast",
+  "tier": 3,
+  "tier_rank": 1,
+  "difficulty": 2,
+  "primary_tribe": 20,
+  "core_cards": [
+   98824,
+   130996,
+   136129,
+   136125,
+   130298
+  ],
+  "addon_cards": [
+   98831,
+   97408
+  ],
+  "representative_card": "BG37_328",
+  "how_to_play": "Generate bananas using [[Flying Monkey||136125]]. Target spells on your [[Elder Moonbeast||136129]] + [[Balinda Stonehearth||130298]] to buff your beasts. Summon beasts using [[Sewer Lord||130996]] and multiply the attack of the summons using [[Banana Slamma||98824]].",
+  "when_to_commit": "[[Flying Monkey||136125]] + [[Elder Moonbeast||136129]]",
+  "common_enablers": "[[Flying Monkey||136125]]",
+  "summary": "Target spells to scale beasts",
+  "previous_tier": null,
+  "last_updated": "2026-12-10T09:06:00.215410Z",
+  "tier_last_updated": "2026-12-10T09:06:00.215405Z",
+  "created_at": "2026-12-10T09:06:00.215718Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 107,
+  "name": "Dragons - Nether Drake",
+  "tier": 3,
+  "tier_rank": 1,
+  "difficulty": 3,
+  "primary_tribe": 24,
+  "core_cards": [
+   101314,
+   92397,
+   116025
+  ],
+  "addon_cards": [
+   134535,
+   105852
+  ],
+  "representative_card": "BG24_003",
+  "how_to_play": "Get an early [[Nether Drake||92397]]. [[Drakkari Enchanter||101314]] doubles your scaling. Use [[Efficient Engineer||116025]] to proc [[Nether Drake||92397]] as many times as possible.",
+  "when_to_commit": "[[Nether Drake||92397]] + [[Drakkari Enchanter||101314]] or [[Efficient Engineer||116025]]",
+  "common_enablers": "[[Nether Drake||92397]]",
+  "summary": "Scale Dragons end of turn",
+  "previous_tier": 2,
+  "last_updated": "2026-12-11T18:01:40.482795Z",
+  "tier_last_updated": "2026-12-11T18:01:40.482788Z",
+  "created_at": "2026-12-02T06:18:44.780959Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 109,
+  "name": "Aberrations - Ooze",
+  "tier": 2,
+  "tier_rank": 1,
+  "difficulty": 2,
+  "primary_tribe": 126,
+  "core_cards": [
+   134615,
+   135981,
+   134613,
+   97408,
+   135985
+  ],
+  "addon_cards": [
+   135977,
+   134609,
+   136344
+  ],
+  "representative_card": "BG37_514",
+  "how_to_play": "Generate as many Growing Oozes as possible using [[Ominous Ooze||135985]] + [[Titus Rivendare||97408]]. Reborn your [[Ominous Ooze||135985]] using [[Faceless Necromancer||135981]]. Discard your oozes using [[Shambling Shadowfiend||134615]]. [[Underrot Infestor||134613]] and [[Tainted Tormentor||134609]] are good Abberations to buff.",
+  "when_to_commit": "Ooze generation ([[Ominous Ooze||135985]]) + discard ([[Shambling Shadowfiend||134615]]).",
+  "common_enablers": "Ooze generation ([[Ominous Ooze||135985]]",
+  "summary": "Discard oozes to buff abberation",
+  "previous_tier": 1,
+  "last_updated": "2026-12-11T17:46:48.851486Z",
+  "tier_last_updated": "2026-12-11T17:46:48.851481Z",
+  "created_at": "2026-12-02T06:44:55.838570Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 6,
+  "name": "Undead - Overflow",
+  "tier": 2,
+  "tier_rank": 2,
+  "difficulty": 2,
+  "primary_tribe": 11,
+  "core_cards": [
+   114379,
+   97408,
+   135238,
+   126955,
+   62230
+  ],
+  "addon_cards": [
+   113156,
+   130298
+  ],
+  "representative_card": "BG30_129",
+  "how_to_play": "Stack as many deathrattles on an undead as possible using [[Scaretaker||135238]]. [[Balinda Stonehearth||130298]] doubles the Scaretaker effect. Then, use [[Monstrous Macaw||62230]] to proc the deathrattle of the overflow unit. [[Catacomb Crasher||114379]] and [[Thundering Abomination||113156]] scale per overflowed card, and [[Titus Rivendare||97408]] doubles the effect. ADVANCED: With a [[Wintergrasp Ghoul||126955]] midgame setup, start putting deathrattles on the ghoul and proc that with [[Monstrous Macaw||62230]] so you can get 10 Tomb Turning spells a turn along with a lot of overflow. Then, pick [[Mummifier||108992]] to destroy and reborn your [[Scaretaker||135238]], and then destroy it with [[Maw Caster||121508]] to reactivate it multiple times a turn.",
+  "when_to_commit": "[[Scaretaker||135238]] + [[Catacomb Crasher||114379]] or [[Wintergrasp Ghoul||126955]] + [[Titus Rivendare||97408]]",
+  "common_enablers": "[[Scaretaker||135238]]\r\n[[Wintergrasp Ghoul||126955]]",
+  "summary": "Overflow your board to scale",
+  "previous_tier": 1,
+  "last_updated": "2026-12-11T17:38:18.142879Z",
+  "tier_last_updated": "2026-12-11T17:38:18.142876Z",
+  "created_at": "2024-11-25T15:10:44.463088Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 26,
+  "name": "Quilboar - Quilboars - End of Turn",
+  "tier": 3,
+  "tier_rank": 1,
+  "difficulty": 2,
+  "primary_tribe": 43,
+  "core_cards": [
+   130149,
+   136053,
+   80755,
+   87084,
+   101314
+  ],
+  "addon_cards": [
+   96786,
+   116025,
+   134579
+  ],
+  "representative_card": "BG35_431",
+  "how_to_play": "Scale your gems using [[Young Murk-Eye||87084]] + [[Sanguine Champion||80755]]. Cast a ton of gems end of turn using [[Earthsong Shaman||130149]]. Both of these effects get doubled using [[Drakkari Enchanter||101314]]. Use [[Temple Keeper||136053]] to add keywords to [[Earthsong Shaman||130149]] and use [[Efficient Engineer||116025]] to additionally proc Shaman's end of turn.",
+  "when_to_commit": "[[Drakkari Enchanter||101314]] + [[Earthsong Shaman||130149]] + gem scaling ([[Sanguine Champion||80755]])",
+  "common_enablers": "gem scaling ([[Sanguine Champion||80755]])",
+  "summary": "Put gems on all minions end of turn",
+  "previous_tier": 2,
+  "last_updated": "2026-12-11T18:01:55.914356Z",
+  "tier_last_updated": "2024-12-16T19:15:56.173515Z",
+  "created_at": "2024-12-12T00:40:57.767500Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 76,
+  "name": "Demons - Spells/Shop Buff",
+  "tier": 2,
+  "tier_rank": 1,
+  "difficulty": 1,
+  "primary_tribe": 15,
+  "core_cards": [
+   134523,
+   120664,
+   116697,
+   121687
+  ],
+  "addon_cards": [
+   130662,
+   96786,
+   99228,
+   134555,
+   122520,
+   130298,
+   122516,
+   132901
+  ],
+  "representative_card": "BG31_871",
+  "how_to_play": "Spell generation usually comes from taunted [[Nonchalant Napper||134523]], but [[Sky Admiral Rogers||122516]] + [[Proud Privateer||122520]] works as well. Buff the shop using [[Dream Inquisitor||120664]] + [[Ashen Corruptor||121687]]. Eat the shop using [[Batty Terrorguard||116697]]. You may opt to use [[Gorloc Gardener||134555]] or [[Brann Bronzebeard||96786]] for additional spell generation. You may use [[Twisted Wrathguard||130662]] or [[Tichondrius||99228]] to stabilize before you have [[Batty Terrorguard||116697]]. You may use [[Balinda Stonehearth||130298]] for additional spell casts, and [[Devilish Distractor||132901]] for permanent spell scaling instead of [[Dream Inquisitor||120664]] + [[Ashen Corruptor||121687]] combo.",
+  "when_to_commit": "Early [[Nonchalant Napper||134523]] + shop buff ([[Ashen Corruptor||121687]] + [[Dream Inquisitor||120664]]) + [[Batty Terrorguard||116697]]",
+  "common_enablers": "[[Nonchalant Napper||134523]]",
+  "summary": "Cast spells to consume buffed shop.",
+  "previous_tier": 1,
+  "last_updated": "2026-12-11T17:47:35.652930Z",
+  "tier_last_updated": "2026-12-11T17:47:35.652925Z",
+  "created_at": "2026-02-04T18:07:02.303933Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ },
+ {
+  "id": 113,
+  "name": "Murlocs - Squirky Scholar",
+  "tier": 3,
+  "tier_rank": 1,
+  "difficulty": 2,
+  "primary_tribe": 14,
+  "core_cards": [
+   130298,
+   135479,
+   134557,
+   101314
+  ],
+  "addon_cards": [
+   131216,
+   116025,
+   96776
+  ],
+  "representative_card": "BG37_023",
+  "how_to_play": "Add a Deepwater clan spell to your hand at some point, using [[Deepwater Chieftain||131216]]. Use [[Squirky||135479]] to keep buffing this spell in your hand every turn. Cast this buffed spell at the end of your turn using [[Bloodfin Scholar||134557]]. Finally, this effect is doubled using [[Balinda Stonehearth||130298]] and [[Drakkari Enchanter||101314]].",
+  "when_to_commit": "[[Bloodfin Scholar||134557]] + [[Squirky||135479]]",
+  "common_enablers": "[[Bloodfin Scholar||134557]]\r\n[[Squirky||135479]]",
+  "summary": "Buff a spell in hand to scale murlocs",
+  "previous_tier": null,
+  "last_updated": "2026-12-10T08:13:00.050094Z",
+  "tier_last_updated": "2026-12-10T08:13:00.050091Z",
+  "created_at": "2026-12-10T08:13:00.050381Z",
+  "hidden": false,
+  "author_name": "JeefHS"
+ }
+]

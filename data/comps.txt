@@ -1,0 +1,19 @@
+鱼人 - 手速 | tier=1 | diff=1 | slug=yu-ren-shou-su | 施放酒馆等级3的法术强化鱼人
+亡灵 - 手速亡灵 | tier=2 | diff=1 | slug=wang-ling-shou-su-wang-ling | 利用无限铸币提高亡灵的攻击力
+元素 - 亡语 | tier=2 | diff=3 | slug=yuan-su-wang-yu | 利用亡语成长元素
+野猪人 - 关键词 | tier=2 | diff=3 | slug=ye-zhu-ren-guan-jian-ci | 回合结束时使用宝石
+畸变怪 - 软泥怪 | tier=2 | diff=2 | slug=ji-bian-guai-ruan-ni-guai | 弃掉软泥怪来增益畸变体
+恶魔 - 法术/商店增益 | tier=2 | diff=1 | slug=e-mo-fa-zhu-shang-dian-zeng-yi | 施放法术，吞食被强化的酒馆。
+亡灵 - 溢出 | tier=2 | diff=2 | slug=wang-ling-yi-chu | 溢出场面来成长
+茶壶 | tier=2 | diff=2 | slug=cha-hu | 施放指向性法术，成长所有种族
+龙 - 巨龙风暴 | tier=3 | diff=2 | slug=long-ju-long-feng-bao | 施放巨龙风暴，在回合结束时增益龙
+野兽 - 戈德林 | tier=3 | diff=2 | slug=ye-shou-ge-de-lin | 在战斗中召唤强化的野兽
+元素 - 关键词 | tier=3 | diff=3 | slug=yuan-su-guan-jian-ci | 添加关键词来成长场面
+野兽 - 月兽 | tier=3 | diff=2 | slug=ye-shou-yue-shou | 使用指向性法术提升野兽的属性
+龙 - 虚空幼龙 | tier=3 | diff=3 | slug=long-xu-kong-you-long | 回合结束时成长龙
+野猪人 - 野猪人 - 回合结束时 | tier=3 | diff=2 | slug=ye-zhu-ren-ye-zhu-ren-hui-he-jie-shu-shi | 回合结束时给所有随从使用宝石
+鱼人 - 斯奎基学者 | tier=3 | diff=2 | slug=yu-ren-si-kui-ji-xue-zhe | 强化手牌中的法术来成长鱼人
+海盗 - 手速悬赏令 | tier=3 | diff=1 | slug=hai-dao-shou-su-xuan-shang-ling | 使用无限铸币来提升海盗属性
+龙 - 手速火铸唤魔师 | tier=3 | diff=1 | slug=long-shou-su-huo-zhu-huan-mo-shi | 施放法术来成长龙
+全种族光牙流 | tier=3 | diff=3 | slug=quan-chong-zu-guang-ya-liu | 回合结束时成长所有种族
+机械 - 圣盾 | tier=3 | diff=2 | slug=ji-jie-sheng-dun | 施放法术来增益圣盾

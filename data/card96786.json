@@ -1,0 +1,243 @@
+{
+ "minion_dbf_id": 96786,
+ "is_timewarped": false,
+ "is_timewarp_active": true,
+ "is_buddy": false,
+ "tavern_pool_card": {
+  "dbf_id": 96786,
+  "tier": 5,
+  "card_type": 4,
+  "minion_types": [
+   0
+  ]
+ },
+ "in_current_pool": true,
+ "last_seen": null,
+ "comps": [
+  {
+   "comp_id": 110,
+   "comp_guide_admin_link": null,
+   "comp_guide_recently_updated": true,
+   "comp_guide_recently_created": false,
+   "comp_tier_recently_updated": false,
+   "comp_name": "鱼人 - 手速",
+   "comp_slug": "yu-ren-shou-su",
+   "comp_tier": 1,
+   "comp_previous_tier": null,
+   "comp_difficulty": 1,
+   "comp_core_cards": [
+    134555,
+    96786,
+    87084,
+    135940,
+    98948
+   ],
+   "comp_addon_cards": [
+    108922,
+    126641,
+    116178,
+    133026,
+    135473,
+    101314,
+    122281
+   ],
+   "comp_how_to_play": "用[[布莱恩·铜须||96786]] + [[鳄鱼人园丁||134555]]实现无限铸币。前期需要先用[[灰雾渗透者||135473]]获得一些布莱恩的祝福，撑过一场战斗才能实现无限铸币。之后用[[原始鱼人画家||122281]]成长来稳住场面。主要成长手段是[[小瞎眼||87084]] + [[豪壮的新兵||135940]]，手牌中只留下想保留的鱼人（[[好斗的斥候||120677]]或[[狂热变装鱼人||126641]]）",
+   "comp_summary": "施放酒馆等级3的法术强化鱼人",
+   "comp_when_to_commit": "[[布莱恩·铜须||96786]]  + [[鳄鱼人园丁||134555]]",
+   "comp_common_enablers": "[[布莱恩·铜须||96786]]\r\n[[鳄鱼人园丁||134555]]",
+   "comp_recently_updated": true,
+   "comp_last_updated": "2026-12-11T18:03:28.385Z",
+   "comp_tier_last_updated": "2026-12-03T06:59:06.101Z",
+   "comp_representative_card": 134555
+  },
+  {
+   "comp_id": 3,
+   "comp_guide_admin_link": null,
+   "comp_guide_recently_updated": true,
+   "comp_guide_recently_created": false,
+   "comp_tier_recently_updated": true,
+   "comp_name": "亡灵 - 手速亡灵",
+   "comp_slug": "wang-ling-shou-su-wang-ling",
+   "comp_tier": 2,
+   "comp_previous_tier": 1,
+   "comp_difficulty": 1,
+   "comp_core_cards": [
+    95265,
+    126733,
+    122520,
+    122516
+   ],
+   "comp_addon_cards": [
+    96786,
+    134555
+   ],
+   "comp_how_to_play": "[[空军上将罗杰斯||122516]] 与 [[骄傲的私掠者||122520]] 的组合可以提供大量铸币，帮助你找到更多阵容组件。其他可以帮助你实现无限循环的卡牌包括 [[鳄鱼人园丁||134555]] 和 [[布莱恩·铜须||96786]]，但当你在场上投入更多亡灵后，可以将它们替换掉。循环使用每一张免费卡牌（[[酒馆旋风||64077]]），以维持无限循环。实现无限循环后，利用悬赏令和 [[被遗忘者纺织工||126733]] 提高亡灵的攻击力。使用多个具有复生的金色 [[断手被遗忘者||95265]] 来保证阵容强度。",
+   "comp_summary": "利用无限铸币提高亡灵的攻击力",
+   "comp_when_to_commit": "悬赏令生成（[[空军上将罗杰斯||122516]]）+ [[骄傲的私掠者||122520]] + [[被遗忘者纺织工||126733]]",
+   "comp_common_enablers": "[[空军上将罗杰斯||122516]]",
+   "comp_recently_updated": true,
+   "comp_last_updated": "2026-12-10T08:03:14.890Z",
+   "comp_tier_last_updated": "2026-12-10T08:03:14.890Z",
+   "comp_representative_card": 126733
+  },
+  {
+   "comp_id": 76,
+   "comp_guide_admin_link": null,
+   "comp_guide_recently_updated": true,
+   "comp_guide_recently_created": false,
+   "comp_tier_recently_updated": true,
+   "comp_name": "恶魔 - 法术/商店增益",
+   "comp_slug": "e-mo-fa-zhu-shang-dian-zeng-yi",
+   "comp_tier": 2,
+   "comp_previous_tier": 1,
+   "comp_difficulty": 1,
+   "comp_core_cards": [
+    134523,
+    120664,
+    116697,
+    121687
+   ],
+   "comp_addon_cards": [
+    130662,
+    96786,
+    99228,
+    134555,
+    122520,
+    130298,
+    122516,
+    132901
+   ],
+   "comp_how_to_play": "法术来源通常是带嘲讽的[[散漫的睡魔||134523]]，不过[[空军上将罗杰斯||122516]] + [[骄傲的私掠者||122520]]也行。用[[梦境审判官||120664]] + [[灰烬腐蚀者||121687]]增益商店，再用[[狂蝠恐惧卫士||116697]]吃掉商店里的随从。可以选择用[[鳄鱼人园丁||134555]]或[[布莱恩·铜须||96786]]额外获取法术。在拿到[[狂蝠恐惧卫士||116697]]之前，可以用[[扭曲的愤怒卫士||130662]]或[[提克迪奥斯||99228]]稳住场面。还可以用[[巴琳达·斯通赫尔斯||130298]]额外施放法术，或用[[恶魔干扰者||132901]]实现法术永久成长，代替[[梦境审判官||120664]] + [[灰烬腐蚀者||121687]]的搭配。",
+   "comp_summary": "施放法术，吞食被强化的酒馆。",
+   "comp_when_to_commit": "前期拿到[[散漫的睡魔||134523]] + 商店增益（[[灰烬腐蚀者||121687]] + [[梦境审判官||120664]]）+ [[狂蝠恐惧卫士||116697]]",
+   "comp_common_enablers": "[[散漫的睡魔||134523]]",
+   "comp_recently_updated": true,
+   "comp_last_updated": "2026-12-11T17:47:35.652Z",
+   "comp_tier_last_updated": "2026-12-11T17:47:35.652Z",
+   "comp_representative_card": 116697
+  },
+  {
+   "comp_id": 98,
+   "comp_guide_admin_link": null,
+   "comp_guide_recently_updated": true,
+   "comp_guide_recently_created": false,
+   "comp_tier_recently_updated": false,
+   "comp_name": "茶壶",
+   "comp_slug": "cha-hu",
+   "comp_tier": 2,
+   "comp_previous_tier": 1,
+   "comp_difficulty": 2,
+   "comp_core_cards": [
+    96786,
+    130298,
+    133329
+   ],
+   "comp_addon_cards": [
+    120299,
+    136110,
+    136125
+   ],
+   "comp_how_to_play": "对[[守门融合怪||133329]]施放法术，为每种类型的随从各使一个获得增益。[[巴琳达·斯通赫尔斯||130298]]能让你的成长翻倍，[[布莱恩·铜须||96786]]则能提升法术的获取量和整体经济。如果神明是亚煞极，那么使用复生的融合怪会非常强，因为亚煞极会重新召唤一个大体型随从。",
+   "comp_summary": "施放指向性法术，成长所有种族",
+   "comp_when_to_commit": "[[守门融合怪||133329]] + [[巴琳达·斯通赫尔斯||130298]]或法术伤害（[[邪火咒龙||120299]]）",
+   "comp_common_enablers": "法术伤害（[[邪火咒龙||120299]]）\r\n[[守门融合怪||133329]]",
+   "comp_recently_updated": true,
+   "comp_last_updated": "2026-12-03T11:37:45.115Z",
+   "comp_tier_last_updated": "2026-11-04T08:59:30.854Z",
+   "comp_representative_card": 133329
+  },
+  {
+   "comp_id": 26,
+   "comp_guide_admin_link": null,
+   "comp_guide_recently_updated": true,
+   "comp_guide_recently_created": false,
+   "comp_tier_recently_updated": false,
+   "comp_name": "野猪人 - 野猪人 - 回合结束时",
+   "comp_slug": "ye-zhu-ren-ye-zhu-ren-hui-he-jie-shu-shi",
+   "comp_tier": 3,
+   "comp_previous_tier": 2,
+   "comp_difficulty": 2,
+   "comp_core_cards": [
+    130149,
+    136053,
+    80755,
+    87084,
+    101314
+   ],
+   "comp_addon_cards": [
+    96786,
+    116025,
+    134579
+   ],
+   "comp_how_to_play": "用[[小瞎眼||87084]] + [[鲜血勇士||80755]]让宝石成长。用[[大地之歌萨满祭司||130149]]在回合结束时打出大量宝石。[[达卡莱附魔师||101314]]可以让这两种效果都翻倍。用[[神殿守卫||136053]]给[[大地之歌萨满祭司||130149]]添加关键词，再用[[高效机师||116025]]额外触发萨满祭司的回合结束效果。",
+   "comp_summary": "回合结束时给所有随从使用宝石",
+   "comp_when_to_commit": "[[达卡莱附魔师||101314]] + [[大地之歌萨满祭司||130149]] + 宝石成长（[[鲜血勇士||80755]]）",
+   "comp_common_enablers": "宝石成长（[[鲜血勇士||80755]]）",
+   "comp_recently_updated": true,
+   "comp_last_updated": "2026-12-11T18:01:55.914Z",
+   "comp_tier_last_updated": "2024-12-16T19:15:56.173Z",
+   "comp_representative_card": 130149
+  },
+  {
+   "comp_id": 89,
+   "comp_guide_admin_link": null,
+   "comp_guide_recently_updated": true,
+   "comp_guide_recently_created": false,
+   "comp_tier_recently_updated": false,
+   "comp_name": "海盗 - 手速悬赏令",
+   "comp_slug": "hai-dao-shou-su-xuan-shang-ling",
+   "comp_tier": 3,
+   "comp_previous_tier": 2,
+   "comp_difficulty": 1,
+   "comp_core_cards": [
+    122516,
+    122921,
+    96786,
+    122520
+   ],
+   "comp_addon_cards": [
+    98889,
+    134577,
+    103676
+   ],
+   "comp_how_to_play": "用[[空军上将罗杰斯||122516]] + [[骄傲的私掠者||122520]]体系实现无限经济，[[布莱恩·铜须||96786]]能帮你启动。用[[老迈的船长||122921]]随你施放的法术成长。",
+   "comp_summary": "使用无限铸币来提升海盗属性",
+   "comp_when_to_commit": "[[空军上将罗杰斯||122516]] + [[骄傲的私掠者||122520]]无限铸币",
+   "comp_common_enablers": "[[空军上将罗杰斯||122516]]",
+   "comp_recently_updated": true,
+   "comp_last_updated": "2026-12-02T06:38:47.398Z",
+   "comp_tier_last_updated": "2026-12-02T06:38:47.398Z",
+   "comp_representative_card": 122516
+  },
+  {
+   "comp_id": 73,
+   "comp_guide_admin_link": null,
+   "comp_guide_recently_updated": true,
+   "comp_guide_recently_created": false,
+   "comp_tier_recently_updated": false,
+   "comp_name": "龙 - 手速火铸唤魔师",
+   "comp_slug": "long-shou-su-huo-zhu-huan-mo-shi",
+   "comp_tier": 3,
+   "comp_previous_tier": 2,
+   "comp_difficulty": 1,
+   "comp_core_cards": [
+    108463,
+    120301,
+    122516,
+    122520
+   ],
+   "comp_addon_cards": [
+    96786,
+    95006
+   ],
+   "comp_how_to_play": "[[火铸唤魔师||120301]]会随你施放的法术数量成长。法术主要来自[[空军上将罗杰斯||122516]]和[[骄傲的私掠者||122520]]生成的悬赏令。这套流派必须做到无限经济，可以用[[布莱恩·铜须||96786]]帮助实现。循环买卖所有低费卡牌（[[商贩元素||64038]]）来花掉铸币并维持无限。在场上留一个[[执念诗心龙||108463]]，以获得唤魔师的永久属性。用[[琥珀卫士||95006]]让唤魔师获得永久圣盾。",
+   "comp_summary": "施放法术来成长龙",
+   "comp_when_to_commit": "[[火铸唤魔师||120301]] + [[空军上将罗杰斯||122516]] + [[骄傲的私掠者||122520]]",
+   "comp_common_enablers": "[[空军上将罗杰斯||122516]]",
+   "comp_recently_updated": true,
+   "comp_last_updated": "2026-12-02T06:31:15.357Z",
+   "comp_tier_last_updated": "2026-12-02T06:31:15.357Z",
+   "comp_representative_card": 120301
+  }
+ ]
+}

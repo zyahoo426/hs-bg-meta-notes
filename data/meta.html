@@ -1,0 +1,478 @@
+
+
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	
+	<meta charset="utf-8"/><link rel="preconnect" href="https://static.hsreplay.net"/><link rel="preconnect" href="https://cdnjs.cloudflare.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><title>酒馆战棋数据和指南 - HSReplay.net</title><meta name="description" content="通过数据驱动的洞察掌握炉石传说酒馆战棋。探索英雄梯队列表、获胜流派、随从统计等数据！"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="twitter:site" content="@HSReplayNet"/><link rel="icon" type="image/x-icon" href="https://static.hsreplay.net/static/images/favicon-battlegrounds.c43517b93433.ico"/><link rel="icon" type="image/png" href="https://static.hsreplay.net/static/images/favicon-battlegrounds-16x16.60acd99f586b.png"/><link rel="icon" type="image/png" href="https://static.hsreplay.net/static/images/favicon-battlegrounds-32x32.73f32ac12abd.png"/><link rel="apple-touch-icon" sizes="400x400" href="https://static.hsreplay.net/static/images/hsreplay-thumbnail.1980feab09a7.png"/><link rel="mask-icon" href="https://static.hsreplay.net/static/images/mask-icon.ac66bd001f0d.svg" color="#361637"/><meta name="msapplication-TileColor" content="#361637"/><link rel="stylesheet" href="https://static.hsreplay.net/static/vendor/bootstrap/css/bootstrap.min.919d9029303f.css" type="text/css"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&amp;family=Montserrat:wght@400;500;700;800;900" type="text/css"/><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" type="text/css"/><link rel="stylesheet" href="https://static.hsreplay.net/static/fonts/belwefs_extrabold_macroman/stylesheet.0f30a45f3430.css" type="text/css"/><link rel="stylesheet" href="https://static.untapped.gg/fontawesome/css/fontawesome.min.css" type="text/css"/><link rel="stylesheet" href="https://static.untapped.gg/fontawesome/css/light.min.css" type="text/css"/><link rel="stylesheet" href="https://static.untapped.gg/fontawesome/css/solid.min.css" type="text/css"/><link rel="stylesheet" href="https://static.untapped.gg/fontawesome/css/brands.min.css" type="text/css"/><link rel="preconnect" href="https://api.hearthstonejson.com"/><link rel="canonical" href="https://hsreplay.net/zh-hans/battlegrounds/"/><meta property="og:url" content="https://hsreplay.net/zh-hans/battlegrounds/"/><link rel="alternate" hreflang="en" href="https://hsreplay.net/battlegrounds/"/><link rel="alternate" hreflang="fr" href="https://hsreplay.net/fr/battlegrounds/"/><link rel="alternate" hreflang="de" href="https://hsreplay.net/de/battlegrounds/"/><link rel="alternate" hreflang="ko" href="https://hsreplay.net/ko/battlegrounds/"/><link rel="alternate" hreflang="es" href="https://hsreplay.net/es/battlegrounds/"/><link rel="alternate" hreflang="es-MX" href="https://hsreplay.net/es-mx/battlegrounds/"/><link rel="alternate" hreflang="ru" href="https://hsreplay.net/ru/battlegrounds/"/><link rel="alternate" hreflang="zh-TW" href="https://hsreplay.net/zh-hant/battlegrounds/"/><link rel="alternate" hreflang="zh-CN" href="https://hsreplay.net/zh-hans/battlegrounds/"/><link rel="alternate" hreflang="it" href="https://hsreplay.net/it/battlegrounds/"/><link rel="alternate" hreflang="pt-BR" href="https://hsreplay.net/pt-br/battlegrounds/"/><link rel="alternate" hreflang="pl" href="https://hsreplay.net/pl/battlegrounds/"/><link rel="alternate" hreflang="ja" href="https://hsreplay.net/ja/battlegrounds/"/><link rel="alternate" hreflang="th" href="https://hsreplay.net/th/battlegrounds/"/><link rel="alternate" hreflang="x-default" href="https://hsreplay.net/battlegrounds/"/><meta property="og:type" content="website"/><meta property="og:site_name" content="HSReplay.net"/><meta property="og:locale" content="zh_CN"/><meta property="og:image" content="https://static.hsreplay.net/static/images/hsreplay-thumbnail.1980feab09a7.png"/><meta property="og:image:width" content="400"/><meta property="og:image:height" content="400"/><meta property="fb:app_id" content="1278788528798942"/><meta property="og:title" content="酒馆战棋数据和指南"/><meta property="og:description" content="通过数据驱动的洞察掌握炉石传说酒馆战棋。探索英雄梯队列表、获胜流派、随从统计等数据！"/><meta name="apple-mobile-web-app-title" content="HSReplay.net"/><meta name="theme-color" content="#231924"/>
+
+	<script src="https://static.hsreplay.net/static/webpack/runtime.98a404f183ac4486c0db.js" ></script>
+<link href="https://static.hsreplay.net/static/webpack/main.5599d4de4cf5a87ad897.css" rel="stylesheet" />
+<script src="https://static.hsreplay.net/static/webpack/main.58f0b924da4f612af19e.js" ></script>
+	<script src="https://static.hsreplay.net/static/webpack/i18n_zh-hans.3c061b8e583b94221420.js" ></script>
+
+	
+		<script id="userdata" type="application/json">{"site": {"languages": {"en": "English", "fr": "Fran\u00e7ais", "de": "Deutsch", "ko": "\ud55c\uad6d\uc5b4", "es": "Espa\u00f1ol (EU)", "es-mx": "Espa\u00f1ol (AL)", "ru": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439", "zh-hant": "\u7e41\u9ad4\u4e2d\u6587", "zh-hans": "\u7b80\u4f53\u4e2d\u6587", "it": "Italiano", "pt-br": "Portugu\u00eas (AL)", "pl": "Polski", "ja": "\u65e5\u672c\u8a9e", "th": "\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22"}, "locale_basename": "/zh-hans", "accept_locale": "en", "urls": {"account_login": "/zh-hans/account/login/", "battlenet_login": "/account/battlenet/login/", "battlenet_login_cn": "/account/battlenet/login/?region=cn", "hdt_download": "https://github.com/HearthSim/HDT-Releases/releases/download/v1.62.0/HDT-Installer.exe", "hstracker_download": "https://github.com/HearthSim/HSTracker-Releases/releases/download/3.7.10/HSTracker.app.zip"}}, "features": {"ads-venatus-prosper": {"enabled": true}, "mulligan-overlay": {"enabled": true}, "decks-list-mobile": {"enabled": true}, "bgs-download-page": {"enabled": true}, "home-links-mobile": {"enabled": true}, "ab:home-panel-order-mobile": {"enabled": false}, "dual-class-matrix": {"enabled": true}, "ads": {"enabled": true}, "intercom": {"enabled": true}, "mulligan-gv2-new-tips": {"enabled": true}, "popovers": {"enabled": true}, "bgs-new-tierlist": {"enabled": true}, "translation-popover": {"enabled": true}, "ab:bgs-navbar-overlay-button": {"enabled": true}, "ab:tier7-subscribe-scroll": {"enabled": true}, "battlegrounds-comp-stats-banner": {"enabled": true}, "hdt-velopack": {"enabled": true}, "classic-mode-filter": {"enabled": true}, "latest-updates": {"enabled": true}, "new-premium-page": {"enabled": true}, "region-filter-china": {"enabled": true}, "archetype-details-timeframe-filter": {"enabled": true}, "ab:home-banner": {"enabled": true}, "bgs-my-stats-duos": {"enabled": true}, "underground-stats": {"enabled": true}, "xsolla": {"enabled": true}, "home-feature-banner": {"enabled": true}, "bgs-inspiration": {"enabled": true}, "mulligan-guide-auto-filter": {"enabled": true}, "mulligan-guide-api": {"enabled": true}, "feedback-bubble": {"enabled": true}, "streamer-decks": {"enabled": true}, "winning-decks-redis": {"enabled": true}, "assemble-pools": {"enabled": true}, "ab:chinese-discount-label": {"enabled": true}, "limited-time-sale": {"enabled": true}, "bgs-navbar-new-tag": {"enabled": true}, "bgs-landing": {"enabled": true}, "arena-guides": {"enabled": true}, "bgs-patch-notes": {"enabled": true}, "hs-mulligan-v2": {"enabled": true}, "custom-notifications": {"enabled": true}, "download-hdt-modal": {"enabled": true}, "mixpanel": {"enabled": true}, "battlegrounds-hero-guides": {"enabled": true}, "regional-pricing": {"enabled": true}, "frontpage-rank-filter": {"enabled": true}, "send-value-moments": {"enabled": true}, "ab:aa-validation": {"enabled": true}}, "products": {"premium": {"id": 1}, "battlegrounds": {"id": 2}}, "user": {"is_authenticated": false, "ipcountry": "US", "locale": "zh-hans", "hearthstone_locale": "zhCN", "currency": "CNY", "num_seconds_to_card_reveal": 0, "card_reveal_image_urls": ["https://media.hearthsim.net/hsreplaynet/card-reveal/zhCN/ROGUE_TIME_001_zhCN_ChronoDaggers-119270_NORMAL.png", "https://media.hearthsim.net/hsreplaynet/card-reveal/zhCN/ROGUE_TIME_710_zhCN_TroubledDouble-120790_NORMAL.png", "https://media.hearthsim.net/hsreplaynet/card-reveal/zhCN/ROGUE_TIME_711_zhCN_Flashback-120793_NORMAL.png", "https://media.hearthsim.net/hsreplaynet/card-reveal/zhCN/ROGUE_TIME_712_zhCN_Dethrone-120797_NORMAL.png", "https://media.hearthsim.net/hsreplaynet/card-reveal/zhCN/ROGUE_TIME_770_zhCN_FastForward-121142_NORMAL.png"], "card_reveal_texts": ["This card's flexibility is its strength. It can hit minions or face and with the rewind mechanic, if you lowroll you just rewind. Also, at 3 mana it can be cheated out with cards like [[Sandbox Scoundrel||TOY_521||103603]] and [[Preparation||CORE_EX1_145||69623]].", "This card is weaker than similar cards like [[Bargain Bin Buccaneer||TOY_516||103488]] or [[Double Agent||AV_711||70203]]. However, it could be good in a deck like the unnerfed Shaffar Rogue or a hyper face deck. With the right synergies this card could see play, but it doesn't slot in easily into established archetypes", "This card is incredibly efficient. Two 1 drops with +1 attack is verythreatening. Throw in a [[Preparation||CORE_EX1_145||69623]] and this could make for a very powerful turn 1.", "Rogue already is very strong with single target removal and usually doesn't want big value cards like this. However, this card will often be an excellent discover, especially off [[Elise the Navigator||TLC_100||117762]] location. Expect it to randomly win games, but not see much play directly in decks.", "Rogue loves two things, cycle and mana cheat. This card does both of them. The card slots nicely into decks like cycle rogue, but realistically isn't strong enough for more value based list like Fyrakk rogue."], "csrftoken": "4mK0MtlTyEdDnKy1ILSKdR05ZyCZ8YJ0OEHIjDFwIbWrSteekD6iM9LoubkE8wGl"}}</script>
+		<script type="text/javascript">_userdata = JSON.parse(document.getElementById("userdata").textContent);</script>
+	
+
+	
+	
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','hsrDataLayer','GTM-WWFBDL9');</script>
+		<!-- End Google Tag Manager -->
+	
+
+	
+
+	
+		<script type="application/json" id="is_showing_ads">true</script>
+		<script type="text/javascript">_is_showing_ads = JSON.parse(document.getElementById("is_showing_ads").textContent);</script>
+	
+
+	<script id="site-notifications" type="application/json">[]</script>
+	<script type="text/javascript">_site_notifications = JSON.parse(document.getElementById("site-notifications").textContent);</script>
+
+	
+		<script id="latest-updates" type="application/json">{"franchise": 1, "updates": [{"id": 18, "title": "\u5168\u65b0\u53ef\u89c6\u5316\u8865\u4e01\u8bf4\u660e", "description": "\u770b\u770b\u6700\u65b0\u7684\u9152\u9986\u6218\u68cb\u8865\u4e01\u90fd\u6539\u4e86\u4ec0\u4e48\u3002\u6bcf\u5f20\u53d7\u5f71\u54cd\u7684\u5361\u724c\u65c1\u8fb9\u90fd\u4f1a\u9644\u4e0a\u5176\u65e7\u7248\u672c\u3002", "franchise": 1, "link": "https://hsreplay.net/battlegrounds/patch-notes/37.2.2/", "link_text": "\u67e5\u770b", "has_image": true, "status": 2, "published_at": "2026-12-10T18:13:27Z"}, {"id": 15, "title": "\u5bf9\u624b\u7684\u9152\u9986\u7b49\u7ea7", "description": "\u9152\u9986\u6218\u68cb\u5168\u65b0\u514d\u8d39\u5b9e\u7528\u529f\u80fd\uff1aHDT\u73b0\u5728\u4f1a\u5728\u6392\u884c\u699c\u65c1\u663e\u793a\u4f60\u4e0b\u4e00\u4e2a\u5bf9\u624b\u7684\u9152\u9986\u7b49\u7ea7\u548c\u4e3b\u8981\u968f\u4ece\u7c7b\u578b\u3002\u5c06\u9f20\u6807\u60ac\u505c\u5728\u4e0a\u9762\u5373\u53ef\u67e5\u770b\u6240\u6709\u4eba\u7684\u4fe1\u606f\u3002", "franchise": 1, "link": "https://hsreplay.net/battlegrounds/overlay/", "link_text": "\u4e0b\u8f7d", "has_image": true, "status": 2, "published_at": "2026-11-26T18:21:25Z"}, {"id": 11, "title": "\u514d\u8d39\u9152\u9986\u6807\u8bb0", "description": "\u5237\u65b0\u53c8\u9519\u8fc7\u4e86\u94dc\u987b\uff1f\u6807\u8bb0\u968f\u4ece\u6216\u968f\u4ece\u7c7b\u578b\uff0cHearthstone Deck Tracker\u4f1a\u5728\u9152\u9986\u4e2d\u5c06\u5176\u9ad8\u4eae\u663e\u793a\u3002", "franchise": 1, "link": "https://hsreplay.net/battlegrounds/overlay/", "link_text": "\u4e86\u89e3\u66f4\u591a", "has_image": true, "status": 2, "published_at": "2026-10-26T21:36:52Z"}, {"id": 8, "title": "\u8981\u9009\u82ac\u5229\u00b7\u83ab\u683c\u987f\u7235\u58eb\uff1f", "description": "\u82f1\u96c4\u9009\u62e9\u5185\u5d4c\u6d6e\u7a97\u73b0\u5728\u4f1a\u4e3a\u82ac\u5229\u7684\u5168\u90e8\u4e09\u4e2a\u82f1\u96c4\u6280\u80fd\u9009\u9879\u8bc4\u5206\uff0cJeef\u7684\u653b\u7565\u4e5f\u4f1a\u6839\u636e\u4f60\u7684\u9009\u62e9\u800c\u53d8\u5316\u3002", "franchise": 1, "link": null, "link_text": null, "has_image": true, "status": 2, "published_at": "2026-10-09T19:51:08Z"}]}</script>
+	
+	<script type="text/javascript">_latest_updates = JSON.parse(document.getElementById("latest-updates").textContent);</script>
+
+	
+
+	
+<script type="text/javascript" src="https://static.hsreplay.net/static/vendor/jquery.min.4f252523d4af.js"></script>
+<script type="text/javascript" src="https://static.hsreplay.net/static/vendor/bootstrap/js/bootstrap.min.2f34b630ffe3.js"></script>
+
+
+	
+	
+	
+		
+		
+<!-- Venatus Prosper Head Snippet -->
+<script src="https://hb.vntsm.com/v4/live/vms/sites/hsreplay.net/index.js" data-disable-placements="video_slider"></script>
+<!-- End Venatus Prosper Head Snippet -->
+
+	
+	
+
+<script src="https://static.hsreplay.net/static/webpack/665.54e3b00a70c41e36f116.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/961.fc274d8cae4cdb7d2f0a.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/4329.a58fb79cbf7315d4dd6a.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/4976.210eb01dc2b1d7d939d5.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/8348.c1aaee03ca4b18ef0a78.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/61.d9f29efadd0a75e45bad.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/7138.d0167bde347c8d7db2f9.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/5151.62ceca8348f6980f357c.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/4404.fe4680dfadcb13ea37d4.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/7563.ca71ea38b63c9c0f723d.js" ></script>
+<link href="https://static.hsreplay.net/static/webpack/site.047611436fc80d7b922e.css" rel="stylesheet" />
+<script src="https://static.hsreplay.net/static/webpack/site.70dca18a679d8f937fcc.js" ></script>
+
+	
+		<script type="text/javascript">let adsProvider = "None";
+
+
+adsProvider = "Venatus"
+
+
+window.hsrAdsProvider = adsProvider;
+
+
+const MIXPANEL_CUSTOM_LIB_URL = "https://mp.hsreplay.net/lib.min.js";
+(function(f,b){if(!b.__SV){var e,g,i,h;window.mixpanel=b;b._i=[];b.init=function(e,f,c){function g(a,d){var b=d.split(".");2==b.length&&(a=a[b[0]],d=b[1]);a[d]=function(){a.push([d].concat(Array.prototype.slice.call(arguments,0)))}}var a=b;"undefined"!==typeof c?a=b[c]=[]:c="mixpanel";a.people=a.people||[];a.toString=function(a){var d="mixpanel";"mixpanel"!==c&&(d+="."+c);a||(d+=" (stub)");return d};a.people.toString=function(){return a.toString(1)+".people (stub)"};i="disable time_event track track_pageview track_links track_forms track_with_groups add_group set_group remove_group register register_once alias unregister identify name_tag set_config reset opt_in_tracking opt_out_tracking has_opted_in_tracking has_opted_out_tracking clear_opt_in_out_tracking start_batch_senders people.set people.set_once people.unset people.increment people.append people.union people.track_charge people.clear_charges people.delete_user people.remove".split(" ");
+for(h=0;h<i.length;h++)g(a,i[h]);var j="set set_once union unset remove delete".split(" ");a.get_group=function(){function b(c){d[c]=function(){call2_args=arguments;call2=[c].concat(Array.prototype.slice.call(call2_args,0));a.push([e,call2])}}for(var d={},e=["get_group"].concat(Array.prototype.slice.call(arguments,0)),c=0;c<j.length;c++)b(j[c]);return d};b._i.push([e,f,c])};b.__SV=1.2;e=f.createElement("script");e.type="text/javascript";e.async=!0;e.src="undefined"!==typeof MIXPANEL_CUSTOM_LIB_URL?
+MIXPANEL_CUSTOM_LIB_URL:"file:"===f.location.protocol&&"//cdn.mxpnl.com/libs/mixpanel-2-latest.min.js".match(/^\/\//)?"https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js":"//cdn.mxpnl.com/libs/mixpanel-2-latest.min.js";g=f.getElementsByTagName("script")[0];g.parentNode.insertBefore(e,g)}})(document,window.mixpanel||[]);
+
+
+mixpanel.init(
+	"da39869dcbc77a77a53506f12ff08094",
+	{
+		api_host: "https://mp.hsreplay.net",
+		persistence_name: "untappedgg_mixpanel",
+		ignore_dnt: true,
+	}
+);
+(function() {
+	if (typeof mixpanel.get_property !== "function") {
+		return;
+	}
+	// Clean up weird numeric super properties
+	for (var i = 0; i < 100; i++) {
+		if (typeof mixpanel.get_property("" + i) === "undefined") {
+			break;
+		}
+		mixpanel.unregister("" + i);
+	}
+})();</script>
+	
+	
+</head>
+<body>
+	
+	
+	<!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WWFBDL9"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+	
+	
+	
+		<style >
+			body {
+				background-color: #eae2eb;
+			}
+		</style>
+	
+
+	<a class="skip-link" href="#main-content">跳到主要内容</a>
+
+	<header class="site-header">
+		
+			
+
+
+
+
+
+
+
+
+<div
+	id="navbar"
+	class="navbar navbar-hsreplay navbar-battlegrounds"
+	data-site-section="battlegrounds"
+>
+	<div id="navbar-locale-suggestion-container"></div>
+
+	<div class="navbar-header">
+		<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse" aria-expanded="false">
+			<span class="sr-only">切换导航</span>
+			<span class="icon-bar"></span>
+			<span class="icon-bar"></span>
+			<span class="icon-bar"></span>
+		</button>
+		<a class="navbar-brand" href="/zh-hans/battlegrounds/">
+			<span class="navbar-brand-top">
+				<img src="https://static.hsreplay.net/static/images/logo.58ae9cde1d07.png" id="navbar-logo" alt="" height="32" width="25" />
+				<span class="navbar-brand-name">HSReplay.net</span>
+			</span>
+			<span class="navbar-brand-developed-by">
+				<span class="navbar-brand-developed-by-text">developed by</span>
+				<img src="https://static.untapped.gg/react-components/logo.svg" alt="Untapped.gg" class="navbar-brand-untapped-logo" />
+			</span>
+		</a>
+	</div>
+
+	<div class="container-fluid">
+		<nav class="collapse navbar-collapse" id="navbar-collapse">
+			<h2 class="sr-only">Site navigation</h2>
+			
+				
+					<ul class="nav navbar-nav">
+						<li id="site-nav">
+							
+							<div class="site-nav-placeholder">
+								<div class="site-nav-placeholder__entry">
+									
+										<img src="https://static.hsreplay.net/static/images/game-mode/battlegrounds.f8adb4811be2.webp" alt="" />
+										<span>酒馆战棋</span>
+									
+								</div>
+								<i class="fa fa-chevron-down"></i>
+							</div>
+						</li>
+
+						
+							<li>
+								<a href="/zh-hans/battlegrounds/overlay/" id="navbar-link-downloads">
+									<span class="glyphicon glyphicon-download-alt" aria-hidden="true"></span>
+									<span class="hidden-sm hidden-md">内嵌浮窗</span>
+								</a>
+							</li>
+							<li id="navbar-link-premium">
+								<a href="/zh-hans/battlegrounds/tier7/" class="text-premium"><img
+										src="https://static.hsreplay.net/static/images/battlegrounds/icons/tier7-small.d5b1e2fe5d8f.svg"
+										class="navbar-battlegrounds__icon"
+										alt=""
+									/><span>Tier7</span><i class="price-tag price-tag--background-red price-tag--cutout-purple">促销！</i></a>
+							</li>
+							<li>
+								<a href="/zh-hans/battlegrounds/comps/" id="navbar-link-battlegrounds-comps">
+									<img
+										src="https://static.hsreplay.net/static/images/battlegrounds/icons/compositions.41920bb048db.svg"
+										class="navbar-battlegrounds__icon"
+										alt=""
+									/>
+									<span class="hidden-sm hidden-md">流派</span>
+								</a>
+							</li>
+							
+							
+							
+							
+							<li>
+								<a href="/zh-hans/battlegrounds/timewarp/" id="navbar-link-battlegrounds-trinkets">
+									<img
+										src="https://static.hsreplay.net/static/images/battlegrounds/icons/timewarp-icon.b9c5ce92054e.svg"
+										class="navbar-battlegrounds__icon"
+										alt=""
+									/>
+									<span class="hidden-sm hidden-md">时空扭曲</span>
+								</a>
+							</li>
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							<li>
+								<a href="/zh-hans/battlegrounds/heroes/" id="navbar-link-battlegrounds-heroes">
+									<img
+										src="https://static.hsreplay.net/static/images/battlegrounds/icons/heroes.dd86546937ab.svg"
+										class="navbar-battlegrounds__icon"
+										alt=""
+									/>
+									<span class="hidden-sm hidden-md">英雄</span>
+								</a>
+							</li>
+							<li>
+								<a href="/zh-hans/battlegrounds/minions/" id="navbar-link-battlegrounds-minions">
+									<img
+										src="https://static.hsreplay.net/static/images/battlegrounds/icons/minions.240527ebebed.svg"
+										class="navbar-battlegrounds__icon"
+										alt=""
+									/>
+									<span class="hidden-sm hidden-md">随从</span>
+								</a>
+							</li>
+							
+							
+							<li>
+								<a href="/zh-hans/battlegrounds/patch-notes/" id="navbar-link-battlegrounds-patch-notes">
+									<img
+										src="https://static.hsreplay.net/static/images/battlegrounds/icons/patch-notes.cc7f9ac032a4.svg"
+										class="navbar-battlegrounds__icon"
+										alt=""
+									/>
+									<span class="hidden-sm hidden-md">补丁说明</span>
+									<i class="new-tag new-tag--background-red">新</i>
+								</a>
+							</li>
+							
+						
+					</ul>
+				
+
+				<ul
+					class="nav navbar-nav navbar-right"
+					id="user-nav"
+					data-hide-login="0"
+				></ul>
+			
+		</nav>
+	</div>
+
+	
+	<div id="navbar-subheader"></div>
+	<script type="text/javascript">if (window._renderNavbarSubheader) { window._renderNavbarSubheader(); }</script>
+	<div id="navbar-notifications-container"></div>
+	<div id="navbar-sts2-promo-container" style="max-height:62px"></div>
+	<div id="navbar-limited-time-sale-notification-container"></div>
+	
+	
+	
+	<div id="navbar-card-reveal-notification-container"></div>
+	<div id="navbar-login-notification-container"></div>
+
+	<div id="modal-marketing-container"></div>
+	<div id="modal-login-container"></div>
+
+	
+</div>
+
+		
+	</header>
+
+	
+
+	<div
+		id="page-info"
+		data-franchise="Battlegrounds"
+		data-sub-franchise=""
+		data-page-route="battlegrounds/"
+		role="none"
+	>
+	</div>
+
+	<div id="bottom-stack"></div>
+
+	<div id="main-content" tabindex="-1"></div>
+
+	
+	<div id="content">
+	
+<script type="application/json" id="react_context">{"compGuides": [{"comp_id": 110, "comp_guide_recently_updated": true, "comp_tier_recently_updated": false, "comp_name": "\u9c7c\u4eba - \u624b\u901f", "comp_slug": "yu-ren-shou-su", "comp_tier": 1, "comp_difficulty": 1, "comp_core_cards": [134555, 96786, 87084, 135940, 98948], "comp_summary": "\u65bd\u653e\u9152\u9986\u7b49\u7ea73\u7684\u6cd5\u672f\u5f3a\u5316\u9c7c\u4eba", "comp_last_updated": "2026-12-11T18:03:28.385Z", "comp_tier_last_updated": "2026-12-03T06:59:06.101Z", "comp_representative_card": 134555}, {"comp_id": 3, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u4ea1\u7075 - \u624b\u901f\u4ea1\u7075", "comp_slug": "wang-ling-shou-su-wang-ling", "comp_tier": 2, "comp_difficulty": 1, "comp_core_cards": [95265, 126733, 122520, 122516], "comp_summary": "\u5229\u7528\u65e0\u9650\u94f8\u5e01\u63d0\u9ad8\u4ea1\u7075\u7684\u653b\u51fb\u529b", "comp_last_updated": "2026-12-10T08:03:14.890Z", "comp_tier_last_updated": "2026-12-10T08:03:14.890Z", "comp_representative_card": 126733}, {"comp_id": 114, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u5143\u7d20 - \u4ea1\u8bed", "comp_slug": "yuan-su-wang-yu", "comp_tier": 2, "comp_difficulty": 3, "comp_core_cards": [97408, 134543, 134539, 64062, 62230], "comp_summary": "\u5229\u7528\u4ea1\u8bed\u6210\u957f\u5143\u7d20", "comp_last_updated": "2026-12-11T17:53:36.951Z", "comp_tier_last_updated": "2026-12-11T17:53:36.951Z", "comp_representative_card": 134539}, {"comp_id": 106, "comp_guide_recently_updated": true, "comp_tier_recently_updated": false, "comp_name": "\u91ce\u732a\u4eba - \u5173\u952e\u8bcd", "comp_slug": "ye-zhu-ren-guan-jian-ci", "comp_tier": 2, "comp_difficulty": 3, "comp_core_cards": [122566, 130149, 136053, 134579, 134587], "comp_summary": "\u56de\u5408\u7ed3\u675f\u65f6\u4f7f\u7528\u5b9d\u77f3", "comp_last_updated": "2026-12-11T17:51:53.518Z", "comp_tier_last_updated": "2026-12-02T06:11:21.177Z", "comp_representative_card": 130149}, {"comp_id": 109, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u7578\u53d8\u602a - \u8f6f\u6ce5\u602a", "comp_slug": "ji-bian-guai-ruan-ni-guai", "comp_tier": 2, "comp_difficulty": 2, "comp_core_cards": [134615, 135981, 134613, 97408, 135985], "comp_summary": "\u5f03\u6389\u8f6f\u6ce5\u602a\u6765\u589e\u76ca\u7578\u53d8\u4f53", "comp_last_updated": "2026-12-11T17:46:48.851Z", "comp_tier_last_updated": "2026-12-11T17:46:48.851Z", "comp_representative_card": 135985}, {"comp_id": 76, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u6076\u9b54 - \u6cd5\u672f/\u5546\u5e97\u589e\u76ca", "comp_slug": "e-mo-fa-zhu-shang-dian-zeng-yi", "comp_tier": 2, "comp_difficulty": 1, "comp_core_cards": [134523, 120664, 116697, 121687], "comp_summary": "\u65bd\u653e\u6cd5\u672f\uff0c\u541e\u98df\u88ab\u5f3a\u5316\u7684\u9152\u9986\u3002", "comp_last_updated": "2026-12-11T17:47:35.652Z", "comp_tier_last_updated": "2026-12-11T17:47:35.652Z", "comp_representative_card": 116697}, {"comp_id": 6, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u4ea1\u7075 - \u6ea2\u51fa", "comp_slug": "wang-ling-yi-chu", "comp_tier": 2, "comp_difficulty": 2, "comp_core_cards": [114379, 97408, 135238, 126955, 62230], "comp_summary": "\u6ea2\u51fa\u573a\u9762\u6765\u6210\u957f", "comp_last_updated": "2026-12-11T17:38:18.142Z", "comp_tier_last_updated": "2026-12-11T17:38:18.142Z", "comp_representative_card": 114379}, {"comp_id": 98, "comp_guide_recently_updated": false, "comp_tier_recently_updated": false, "comp_name": "\u8336\u58f6", "comp_slug": "cha-hu", "comp_tier": 2, "comp_difficulty": 2, "comp_core_cards": [96786, 130298, 133329], "comp_summary": "\u65bd\u653e\u6307\u5411\u6027\u6cd5\u672f\uff0c\u6210\u957f\u6240\u6709\u79cd\u65cf", "comp_last_updated": "2026-12-03T11:37:45.115Z", "comp_tier_last_updated": "2026-11-04T08:59:30.854Z", "comp_representative_card": 133329}, {"comp_id": 108, "comp_guide_recently_updated": false, "comp_tier_recently_updated": false, "comp_name": "\u9f99 - \u5de8\u9f99\u98ce\u66b4", "comp_slug": "long-ju-long-feng-bao", "comp_tier": 3, "comp_difficulty": 2, "comp_core_cards": [116025, 134535, 101314, 120299, 134533], "comp_summary": "\u65bd\u653e\u5de8\u9f99\u98ce\u66b4\uff0c\u5728\u56de\u5408\u7ed3\u675f\u65f6\u589e\u76ca\u9f99", "comp_last_updated": "2026-12-02T06:24:58.812Z", "comp_tier_last_updated": "2026-12-02T06:24:58.812Z", "comp_representative_card": 134533}, {"comp_id": 12, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u91ce\u517d - \u6208\u5fb7\u6797", "comp_slug": "ye-shou-ge-de-lin", "comp_tier": 3, "comp_difficulty": 2, "comp_core_cards": [59955, 97408, 62230, 98824, 130996], "comp_summary": "\u5728\u6218\u6597\u4e2d\u53ec\u5524\u5f3a\u5316\u7684\u91ce\u517d", "comp_last_updated": "2026-12-09T08:43:54.055Z", "comp_tier_last_updated": "2026-12-09T08:43:54.055Z", "comp_representative_card": 59955}, {"comp_id": 112, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u5143\u7d20 - \u5173\u952e\u8bcd", "comp_slug": "yuan-su-guan-jian-ci", "comp_tier": 3, "comp_difficulty": 3, "comp_core_cards": [135876, 136053], "comp_summary": "\u6dfb\u52a0\u5173\u952e\u8bcd\u6765\u6210\u957f\u573a\u9762", "comp_last_updated": "2026-12-09T09:04:05.815Z", "comp_tier_last_updated": "2026-12-09T09:04:05.815Z", "comp_representative_card": 135876}, {"comp_id": 115, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u91ce\u517d - \u6708\u517d", "comp_slug": "ye-shou-yue-shou", "comp_tier": 3, "comp_difficulty": 2, "comp_core_cards": [98824, 130996, 136129, 136125, 130298], "comp_summary": "\u4f7f\u7528\u6307\u5411\u6027\u6cd5\u672f\u63d0\u5347\u91ce\u517d\u7684\u5c5e\u6027", "comp_last_updated": "2026-12-10T09:06:00.215Z", "comp_tier_last_updated": "2026-12-10T09:06:00.215Z", "comp_representative_card": 136129}, {"comp_id": 107, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u9f99 - \u865a\u7a7a\u5e7c\u9f99", "comp_slug": "long-xu-kong-you-long", "comp_tier": 3, "comp_difficulty": 3, "comp_core_cards": [101314, 92397, 116025], "comp_summary": "\u56de\u5408\u7ed3\u675f\u65f6\u6210\u957f\u9f99", "comp_last_updated": "2026-12-11T18:01:40.482Z", "comp_tier_last_updated": "2026-12-11T18:01:40.482Z", "comp_representative_card": 92397}, {"comp_id": 26, "comp_guide_recently_updated": true, "comp_tier_recently_updated": false, "comp_name": "\u91ce\u732a\u4eba - \u91ce\u732a\u4eba - \u56de\u5408\u7ed3\u675f\u65f6", "comp_slug": "ye-zhu-ren-ye-zhu-ren-hui-he-jie-shu-shi", "comp_tier": 3, "comp_difficulty": 2, "comp_core_cards": [130149, 136053, 80755, 87084, 101314], "comp_summary": "\u56de\u5408\u7ed3\u675f\u65f6\u7ed9\u6240\u6709\u968f\u4ece\u4f7f\u7528\u5b9d\u77f3", "comp_last_updated": "2026-12-11T18:01:55.914Z", "comp_tier_last_updated": "2024-12-16T19:15:56.173Z", "comp_representative_card": 130149}, {"comp_id": 113, "comp_guide_recently_updated": true, "comp_tier_recently_updated": true, "comp_name": "\u9c7c\u4eba - \u65af\u594e\u57fa\u5b66\u8005", "comp_slug": "yu-ren-si-kui-ji-xue-zhe", "comp_tier": 3, "comp_difficulty": 2, "comp_core_cards": [130298, 135479, 134557, 101314], "comp_summary": "\u5f3a\u5316\u624b\u724c\u4e2d\u7684\u6cd5\u672f\u6765\u6210\u957f\u9c7c\u4eba", "comp_last_updated": "2026-12-10T08:13:00.050Z", "comp_tier_last_updated": "2026-12-10T08:13:00.050Z", "comp_representative_card": 134557}, {"comp_id": 89, "comp_guide_recently_updated": false, "comp_tier_recently_updated": false, "comp_name": "\u6d77\u76d7 - \u624b\u901f\u60ac\u8d4f\u4ee4", "comp_slug": "hai-dao-shou-su-xuan-shang-ling", "comp_tier": 3, "comp_difficulty": 1, "comp_core_cards": [122516, 122921, 96786, 122520], "comp_summary": "\u4f7f\u7528\u65e0\u9650\u94f8\u5e01\u6765\u63d0\u5347\u6d77\u76d7\u5c5e\u6027", "comp_last_updated": "2026-12-02T06:38:47.398Z", "comp_tier_last_updated": "2026-12-02T06:38:47.398Z", "comp_representative_card": 122516}, {"comp_id": 73, "comp_guide_recently_updated": false, "comp_tier_recently_updated": false, "comp_name": "\u9f99 - \u624b\u901f\u706b\u94f8\u5524\u9b54\u5e08", "comp_slug": "long-shou-su-huo-zhu-huan-mo-shi", "comp_tier": 3, "comp_difficulty": 1, "comp_core_cards": [108463, 120301, 122516, 122520], "comp_summary": "\u65bd\u653e\u6cd5\u672f\u6765\u6210\u957f\u9f99", "comp_last_updated": "2026-12-02T06:31:15.357Z", "comp_tier_last_updated": "2026-12-02T06:31:15.357Z", "comp_representative_card": 120301}, {"comp_id": 111, "comp_guide_recently_updated": false, "comp_tier_recently_updated": false, "comp_name": "\u5168\u79cd\u65cf\u5149\u7259\u6d41", "comp_slug": "quan-chong-zu-guang-ya-liu", "comp_tier": 3, "comp_difficulty": 3, "comp_core_cards": [101314, 116025, 136346], "comp_summary": "\u56de\u5408\u7ed3\u675f\u65f6\u6210\u957f\u6240\u6709\u79cd\u65cf", "comp_last_updated": "2026-12-03T07:10:38.829Z", "comp_tier_last_updated": "2026-12-03T07:10:10.087Z", "comp_representative_card": 136346}, {"comp_id": 21, "comp_guide_recently_updated": false, "comp_tier_recently_updated": false, "comp_name": "\u673a\u68b0 - \u5723\u76fe", "comp_slug": "ji-jie-sheng-dun", "comp_tier": 3, "comp_difficulty": 2, "comp_core_cards": [135013, 130298, 135916, 61930, 135023], "comp_summary": "\u65bd\u653e\u6cd5\u672f\u6765\u589e\u76ca\u5723\u76fe", "comp_last_updated": "2026-12-02T06:35:56.242Z", "comp_tier_last_updated": "2026-02-13T19:43:59.595Z", "comp_representative_card": 110321}], "metaPeriod": {"patchVersion": "37.2.2", "isServerSidePatch": false, "mechanics": [4], "season_number": 15, "has_patch_notes": true}}</script>
+<div id="battlegrounds_landing-container"></div>
+
+	<script src="https://static.hsreplay.net/static/webpack/4004.4d216f59a2ca7b0c2655.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/1333.e6afcf6c3a783c9bac7a.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/5406.46be28debe16fd6dabeb.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/3378.6de7eab0fb9fa53fde4c.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/8049.e15cc8b8209c5fd3230f.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/4182.55646dbbadb057b4ce78.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/712.40661046f104c1fa5cba.js" ></script>
+<script src="https://static.hsreplay.net/static/webpack/8167.a9ec41f472b5e5f09e57.js" ></script>
+<link href="https://static.hsreplay.net/static/webpack/battlegrounds_landing.16c87419aed1d2f7b0eb.css" rel="stylesheet" />
+<script src="https://static.hsreplay.net/static/webpack/battlegrounds_landing.9458851bf585a670cd94.js" ></script>
+
+
+	</div>
+	
+
+	
+		<footer class="site-footer site-footer-battlegrounds">
+			
+				
+
+
+
+
+<div class="container">
+	<p class="footer-back-to-top">
+		<a href="#">&uparrow; 返回顶部</a>
+	</p>
+	<div class="row">
+		<div class="col-lg-4 col-md-4">
+			<div class="row footer-brand">
+				<div>
+					<a href="/zh-hans/">
+						<span class="footer-brand-top">
+							<img src="https://static.hsreplay.net/static/images/logo.58ae9cde1d07.png" id="footer-logo" alt="" />
+							<span>HSReplay.net</span>
+						</span>
+					</a>
+					<a href="https://untapped.gg" target="_blank" rel="noopener" class="footer-brand-developed-by">
+						<span class="footer-brand-developed-by-text">developed by</span>
+						<img src="https://static.untapped.gg/react-components/logo.svg" alt="Untapped.gg" class="footer-brand-untapped-logo" />
+					</a>
+				</div>
+			</div>
+			<section>
+				<span class="sr-only">社交媒体：</span>
+				<ul class="horizontal-icons">
+					
+					<li><a href="https://discord.gg/3D6fx8nzUH" target="_blank" rel="noopener" class="social-button"><span class="sr-only">加入我们的Discord服务器</span><svg width="25" height="25" viewBox="0 0 127.14 127.14"><path style="fill:#E5D4E7" d="M107.7 23.46C99.3468 19.6357 90.5283 16.9226 81.47 15.39C80.2305 17.6059 79.1089 19.8857 78.11 22.22C68.4611 20.766 58.6489 20.766 49 22.22C48.0006 19.886 46.879 17.6061 45.64 15.39C36.5759 16.9355 27.7516 19.6551 19.39 23.48C2.79 48.04 -1.71 71.99 0.54 95.6L0.54 95.6C10.2614 102.783 21.1424 108.245 32.71 111.75C35.3147 108.247 37.6195 104.53 39.6 100.64C35.8383 99.2351 32.2077 97.5017 28.75 95.46C29.66 94.8 30.55 94.12 31.41 93.46C51.78 103.04 75.36 103.04 95.73 93.46C96.6 94.17 97.49 94.85 98.39 95.46C94.9257 97.505 91.2883 99.2417 87.52 100.65C89.4981 104.539 91.803 108.252 94.41 111.75C105.988 108.259 116.877 102.799 126.6 95.61L126.6 95.61C129.24 68.23 122.09 44.5 107.7 23.46ZM42.45 81.08C36.18 81.08 31 75.39 31 68.39C31 61.39 36 55.65 42.43 55.65C48.86 55.65 54 61.39 53.89 68.39C53.78 75.39 48.84 81.08 42.45 81.08ZM84.69 81.08C78.41 81.08 73.25 75.39 73.25 68.39C73.25 61.39 78.25 55.65 84.69 55.65C91.13 55.65 96.23 61.39 96.12 68.39C96.01 75.39 91.08 81.08 84.69 81.08Z"></path></svg></a></li><li><a href="https://x.com/HSReplayNet" target="_blank" rel="noopener" class="social-button"><span class="sr-only">在 X 上关注我们</span><svg width="22" height="22" viewBox="0 0 1200 1227"><path style="fill:#E5D4E7" d="M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 619.934L144.011 79.6944H306.615L611.412 515.685L658.88 583.579L1055.08 1150.3H892.476L569.165 687.854V687.828Z"/></svg></a></li><li><a href="https://www.instagram.com/hsreplaynet/" target="_blank" rel="noopener" class="social-button"><span class="sr-only">在Instagram上关注我们</span><svg width="24" height="24" viewBox="0 0 24 24"><path style="fill:#E5D4E7" d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg></a></li><li><a href="https://www.facebook.com/HSReplayNet" target="_blank" rel="noopener" class="social-button"><span class="sr-only">在Facebook为我们点赞</span><svg width="24" height="24" viewBox="0 0 1365.3333 1365.3333"><g transform="matrix(1.3333333,0,0,-1.3333333,0,1365.3333)"><g transform="scale(0.1)"><path style="fill:#E5D4E7" d="m 10240,5120 c 0,2827.7 -2292.3,5120 -5120,5120 C 2292.3,10240 0,7947.7 0,5120 0,2564.46 1872.31,446.301 4320,62.1992 V 3640 H 3020 v 1480 h 1300 v 1128 c 0,1283.2 764.38,1992 1933.9,1992 560.17,0 1146.1,-100 1146.1,-100 V 6880 H 6754.38 C 6118.35,6880 5920,6485.33 5920,6080.43 V 5120 H 7340 L 7113,3640 H 5920 V 62.1992 C 8367.69,446.301 10240,2564.46 10240,5120" /><path style="fill-opacity:0;fill-rule:nonzero;stroke:none" d="m 7113,3640 227,1480 H 5920 v 960.43 c 0,404.9 198.35,799.57 834.38,799.57 H 7400 v 1260 c 0,0 -585.93,100 -1146.1,100 C 5084.38,8240 4320,7531.2 4320,6248 V 5120 H 3020 V 3640 H 4320 V 62.1992 C 4580.67,21.3008 4847.84,0 5120,0 c 272.16,0 539.33,21.3008 800,62.1992 V 3640 h 1193"/></g></g></svg></a></li>
+				</ul>
+			</section>
+			<p class="footer-copyright">
+				&copy; 2026 HearthSim, LLC
+				<br />
+				与Blizzard Entertainment没有从属关系。
+			</p>
+		</div>
+		<div class="col-lg-8 col-md-8">
+			<div class="row">
+				<section class="col-lg-3 col-md-6 col-sm-6 footer-menu">
+					<strong>Hearthstone</strong>
+					<ul>
+						<li><a href="/zh-hans/downloads/">记牌器</a></li>
+						<li class="text-premium"><a href="/zh-hans/premium/">升级会员</a></li>
+						<li><a href="/zh-hans/decks/">标准模式套牌</a></li>
+						<li><a href="/zh-hans/meta/">环境梯队表</a></li>
+						<li><a href="/zh-hans/decks/streamers/">主播套牌</a></li>
+						<li><a href="/zh-hans/arenasmith/">Arenasmith</a></li>
+						<li><a href="/zh-hans/mulligan-gv2/">留牌指南G-V2</a></li>
+						<li><a href="/zh-hans/cards/assemble-pools/">拼装池</a></li>
+						<li><a href="/zh-hans/cards/discover-pools/">发现池</a></li>
+					</ul>
+				</section>
+				<section class="col-lg-3 col-md-6 col-sm-6 footer-menu">
+					<strong><a href="/zh-hans/battlegrounds/">Battlegrounds</a></strong>
+					<ul>
+						<li><a href="/zh-hans/battlegrounds/overlay/">酒馆战棋内嵌浮窗</a></li>
+						<li class="text-premium"><a href="/zh-hans/battlegrounds/tier7/">升级 Tier7</a></li>
+						<li><a href="/zh-hans/battlegrounds/heroes/">酒馆战棋英雄</a></li>
+						<li><a href="/zh-hans/battlegrounds/comps/">酒馆战棋流派</a></li>
+						<li><a href="/zh-hans/battlegrounds/minions/">酒馆战棋随从</a></li>
+						
+						
+						
+						
+						<li><a href="/zh-hans/battlegrounds/timewarp/">酒馆战棋时空扭曲</a></li>
+						<li><a href="/zh-hans/battlegrounds/patch-notes/">酒馆战棋补丁说明</a></li>
+						<li><a href="https://lushihdt.com" target="_blank" rel="noopener">lushihdt.com</a></li>
+					</ul>
+				</section>
+				<div class="clearfix visible-md-block visible-sm-block"></div>
+				<section class="col-lg-3 col-md-6 col-sm-6 footer-menu">
+					<strong>用户支持</strong>
+					<ul>
+						<li>
+							<a
+								href="https://help.hearthsim.net/en/collections/2207447-battlegrounds"
+								target="_blank"
+								rel="noopener"
+							>帮助中心</a>
+						</li>
+						<li><a href="/zh-hans/account/">您的账户</a></li>
+						<li><a href="https://updates.untapped.gg/all" target="_blank" rel="noopener">Changelog</a></li>
+						<li>
+							<a href="https://hearthsim.net/legal/terms-of-service.html" target="_blank" rel="noopener">服务条款</a>
+						</li>
+						<li>
+							<a href="https://hearthsim.net/legal/privacy-policy.html" target="_blank" rel="noopener">隐私权政策</a>
+						</li>
+						<li><a href="/zh-hans/contact/">联系我们</a></li>
+					</ul>
+				</section>
+				<section class="col-lg-3 col-md-6 col-sm-6 footer-menu">
+					<strong><a href="https://untapped.gg" target="_blank" rel="noopener">Untapped.gg</a></strong>
+					<ul>
+						<li>
+							<a href="https://sts2.untapped.gg/" target="_blank" rel="noopener">Slay the Spire 2</a>
+						</li>
+						<li>
+							<a href="https://mtga.untapped.gg/" target="_blank" rel="noopener">Magic: The Gathering Arena</a>
+						</li>
+						<li>
+							<a href="https://snap.untapped.gg/" target="_blank" rel="noopener">MARVEL SNAP</a>
+						</li>
+						<li>
+							<a href="https://ygom.untapped.gg/" target="_blank" rel="noopener">Yu-Gi-Oh! Master Duel</a>
+						</li>
+						<li>
+							<a href="https://pocket.untapped.gg/" target="_blank" rel="noopener">Pokémon TCG Pocket</a>
+						</li>
+						<li>
+							<a href="https://untapped.gg/team" target="_blank" rel="noopener">About Us</a>
+						</li>
+					</ul>
+				</section>
+			</div>
+		</div>
+	</div>
+	
+
+	
+		<div style="height:80px" class="ads-padding"/>
+	
+</div>
+
+			
+		</footer>
+		
+	
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68a1ca92e335f11',t:'MTc5NzA1MTA2NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68a1ca92e335f11',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
